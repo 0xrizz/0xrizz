@@ -56,7 +56,7 @@ Data/Stack  : Python Analytics • Web Scraping • REST APIs • Modern Web App
 ### <img src="./assets/icons/zap.svg" width="18" height="18" valign="middle"/> Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#28](https://github.com/0xrizz/rkb-chatbot/pull/28) in [0xrizz/rkb-chatbot](https://github.com/0xrizz/rkb-chatbot)
+1. 🎉 Merged PR [#29](https://github.com/0xrizz/rkb-chatbot/pull/29) in [0xrizz/rkb-chatbot](https://github.com/0xrizz/rkb-chatbot)
 <!--END_SECTION:activity-->
 
 ---
