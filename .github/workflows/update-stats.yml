@@ -16,20 +16,16 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate stats card (dark)
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f6fc&icon_color=c9d1d9&text_color=8b949e&disable_animations=true
-          path: assets/stats/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sfL --max-time 20 "https://github-stats-extended.vercel.app/api?username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f6fc&icon_color=c9d1d9&text_color=8b949e&disable_animations=true" -o /tmp/stats-dark.svg
+          grep -q "<svg" /tmp/stats-dark.svg && ! grep -q "Something went wrong" /tmp/stats-dark.svg
+          mv /tmp/stats-dark.svg assets/stats/stats-dark.svg
 
       - name: Generate stats card (light)
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&icon_color=57606a&text_color=59636e&disable_animations=true
-          path: assets/stats/stats-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sfL --max-time 20 "https://github-stats-extended.vercel.app/api?username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&icon_color=57606a&text_color=59636e&disable_animations=true" -o /tmp/stats-light.svg
+          grep -q "<svg" /tmp/stats-light.svg && ! grep -q "Something went wrong" /tmp/stats-light.svg
+          mv /tmp/stats-light.svg assets/stats/stats-light.svg
 
       - name: Generate top-langs card (dark)
         uses: readme-tools/github-readme-stats-action@v1
