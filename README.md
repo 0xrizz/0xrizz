@@ -1,6 +1,6 @@
 <div align="center">
 
-<pre style="font-size: 10px; line-height: 1.15; font-family: monospace;">
+<pre>
  ██████╗                                                  
 ██╔═████╗   ██╗  ██╗  ██████╗   ██╗  ███████╗  ███████╗  
 ██║██╔██║  ╚██╗██╔╝   ██╔══██╗  ╚═╝  ╚══███╔╝  ╚══███╔╝  
@@ -21,8 +21,8 @@
 user: 0xrizz
 focus:
   - autonomous_ai_harnesses
-  - spec_driven_development_sdd
-  - agent_performance_optimization
+  - conversational_ai_agents
+  - edge_and_workflow_automation
   - linux_system_automation
 principles:
   - high_signal_low_noise
@@ -33,13 +33,24 @@ principles:
 
 ---
 
+### <img src="./assets/icons/git-branch.svg" width="18" height="18" valign="middle"/> Featured Projects
+
+| Repository | Stack | Summary |
+|---|---|---|
+| [`0xrizz/rkb-chatbot`](https://github.com/0xrizz/rkb-chatbot) | TypeScript • CF Workers | Telegram AI barista & dynamic QRIS commerce (Bun, Redis, n8n) |
+| [`0xrizz/os-manager`](https://github.com/0xrizz/os-manager) | Python • Linux/WSL2 | Autonomous Claude Code harness, 4-tier security matrix & system CLI |
+| [`0xrizz/prompt-engineer`](https://github.com/0xrizz/prompt-engineer) | Python | Centralized prompt engineering studio & multi-repo hub for agentic codebases |
+| [`0xrizz/olist-ecommerce-eda`](https://github.com/0xrizz/olist-ecommerce-eda) | Jupyter • Pandas | Profitability, supply chain & freight ratio optimization analysis |
+
+---
+
 ### <img src="./assets/icons/cpu.svg" width="18" height="18" valign="middle"/> Technical Arsenal
 
 ```text
-Languages   : TypeScript • JavaScript • Rust • Python • Shell • HTML/CSS
-AI / Agent  : Claude Code • Antigravity (AGY) • OpenSpec (SDD) • ECC Framework • Multi-Agent
-Systems/Ops : Linux / WSL2 • Bash Automation • Docker • Git • Tmux • GitHub Actions
-Data/Stack  : Python Analytics • Web Scraping • REST APIs • Modern Web Apps
+Languages   : TypeScript • JavaScript • Python • Rust • Shell
+AI / Agent  : Antigravity • Claude Code • Hermes Agent • Prompt Engineering • Conversational Agents
+Edge & Infra: Bun • Cloudflare Workers • Redis • n8n • Linux / WSL2 • Docker • GitHub Actions
+Data / Stack: EDA (Pandas/Jupyter) • REST APIs • Telegram Bots • Payment (QRIS)
 ```
 
 ---
@@ -47,8 +58,16 @@ Data/Stack  : Python Analytics • Web Scraping • REST APIs • Modern Web App
 ### <img src="./assets/icons/bar-chart.svg" width="18" height="18" valign="middle"/> Telemetry
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=0xrizz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f6fc&icon_color=c9d1d9&text_color=8b949e" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xrizz&layout=compact&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/stats-light.svg" />
+    <img height="165" alt="0xrizz GitHub stats" src="./assets/stats/stats-dark.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/top-langs-light.svg" />
+    <img height="165" alt="0xrizz top languages" src="./assets/stats/top-langs-dark.svg" />
+  </picture>
 </div>
 
 ---
@@ -56,7 +75,13 @@ Data/Stack  : Python Analytics • Web Scraping • REST APIs • Modern Web App
 ### <img src="./assets/icons/zap.svg" width="18" height="18" valign="middle"/> Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#29](https://github.com/0xrizz/rkb-chatbot/pull/29) in [0xrizz/rkb-chatbot](https://github.com/0xrizz/rkb-chatbot)
+```text
+2026-12-25  PUSH      0xrizz/rkb-chatbot      push to main
+2026-12-25  PUSH      0xrizz/rkb-chatbot      push to docs/update-documentation
+2026-12-25  PR_OPEN   0xrizz/rkb-chatbot      pull request (#29)
+2026-12-25  PR_OPEN   0xrizz/rkb-chatbot      pull request (#28)
+2026-12-25  PR_OPEN   0xrizz/rkb-chatbot      pull request (#27)
+```
 <!--END_SECTION:activity-->
 
 ---
@@ -68,7 +93,7 @@ Data/Stack  : Python Analytics • Web Scraping • REST APIs • Modern Web App
 ║  [0xrizz@harness:~]$ init --collaborate                                  ║
 ╠══════════════════════════════════════════════════════════════════════════╣
 ║                                                                          ║
-║  Building autonomous AI agent harnesses, spec-driven development (SDD),  ║
+║  Building autonomous AI agent harnesses, conversational AI agents,       ║
 ║  or high-performance Linux system tooling? Let's connect.                ║
 ║                                                                          ║
 ║  :: Email    : abdulmajidalkarim343@gmail.com                            ║
